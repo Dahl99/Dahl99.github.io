@@ -7,7 +7,7 @@ The site is plain HTML and CSS, so there is no build step or dependencies.
 | File          | Purpose                                                           |
 | ------------- | ----------------------------------------------------------------- |
 | `index.html`  | All page content: intro, projects, about, contact                 |
-| `styles.css`  | Styling. Colours live as variables at the top, light + dark mode  |
+| `styles.css`  | Styling. One Dark colours live as variables at the top            |
 | `404.html`    | Shown by GitHub Pages for unknown URLs                            |
 | `favicon.svg` | Browser tab icon                                                  |
 | `CNAME`       | Tells GitHub Pages which custom domain to serve. Don't delete it  |

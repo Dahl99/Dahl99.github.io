@@ -7,11 +7,10 @@
   --od-fg: #abb2bf;
   --od-fg-bright: #d7dae0;
   --od-fg-muted: #9da5b4;
-  --od-red: #e06c75;
   --od-green: #98c379;
+  --od-yellow: #e5c07b;
   --od-blue: #61afef;
   --od-purple: #c678dd;
-  --od-orange: #d19a66;
 
   --bg: var(--od-bg);
   --surface: var(--od-bg-dark);
@@ -191,8 +190,10 @@ a:hover {
   letter-spacing: 0.02em;
 }
 
+/* Styled like a code comment in One Dark: grey and italic. */
 .eyebrow {
-  color: var(--od-green);
+  color: var(--muted);
+  font-style: italic;
   margin-bottom: 1rem;
 }
 
@@ -201,10 +202,6 @@ a:hover {
   font-weight: 700;
   letter-spacing: -0.035em;
   line-height: 1.04;
-}
-
-.hero h1 .name {
-  color: var(--od-red);
 }
 
 .lede {
@@ -267,7 +264,7 @@ a:hover {
 }
 
 .section-label {
-  color: var(--od-orange);
+  color: var(--muted);
   margin-bottom: 0.5rem;
 }
 
@@ -308,7 +305,7 @@ a:hover {
 }
 
 .card-kicker {
-  color: var(--muted);
+  color: var(--od-green);
   padding-right: 2rem;
 }
 
@@ -407,7 +404,7 @@ a:hover {
 }
 
 .toolbox dt {
-  color: var(--muted);
+  color: var(--od-yellow);
 }
 
 .toolbox dd {
@@ -450,7 +447,7 @@ a:hover {
 }
 
 .contact-kind {
-  color: var(--muted);
+  color: var(--od-green);
 }
 
 .contact-value {
