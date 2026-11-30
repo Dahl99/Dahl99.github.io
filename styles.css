@@ -1,16 +1,29 @@
 /* ---------- Tokens ---------- */
 :root {
-  --bg: #faf9f6;
-  --surface: #ffffff;
-  --text: #16181b;
-  --muted: #5b626b;
-  --border: #e4e1da;
-  --accent: #1d6f5f;
-  --accent-contrast: #ffffff;
-  --accent-soft: #e2f0ec;
-  --tag-text: #24413a;
-  --dot: rgb(22 24 27 / 0.09);
-  --shadow-hover: 0 1px 2px rgb(0 0 0 / 0.04), 0 8px 24px rgb(0 0 0 / 0.06);
+  /* One Dark palette (Atom) */
+  --od-bg: #282c34;
+  --od-bg-dark: #21252b;
+  --od-selection: #3e4451;
+  --od-fg: #abb2bf;
+  --od-fg-bright: #d7dae0;
+  --od-fg-muted: #9da5b4;
+  --od-red: #e06c75;
+  --od-green: #98c379;
+  --od-blue: #61afef;
+  --od-purple: #c678dd;
+  --od-orange: #d19a66;
+
+  --bg: var(--od-bg);
+  --surface: var(--od-bg-dark);
+  --text: var(--od-fg);
+  --heading: var(--od-fg-bright);
+  --muted: var(--od-fg-muted);
+  --border: var(--od-selection);
+  --accent: var(--od-blue);
+  --accent-contrast: var(--od-bg);
+  --tag-text: var(--od-purple);
+  --dot: rgb(171 178 191 / 0.08);
+  --shadow-hover: 0 8px 24px rgb(0 0 0 / 0.35);
 
   --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
@@ -18,24 +31,7 @@
   --radius: 14px;
   --max: 46rem;
   --gutter: 1rem;
-  color-scheme: light;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0e1113;
-    --surface: #151a1d;
-    --text: #e6e9eb;
-    --muted: #9aa4ac;
-    --border: #252c31;
-    --accent: #5ccab1;
-    --accent-contrast: #0b1512;
-    --accent-soft: #142823;
-    --tag-text: #bfe6db;
-    --dot: rgb(230 233 235 / 0.08);
-    --shadow-hover: 0 8px 24px rgb(0 0 0 / 0.35);
-    color-scheme: dark;
-  }
+  color-scheme: dark;
 }
 
 /* ---------- Base ---------- */
@@ -70,6 +66,7 @@ body {
 h1,
 h2,
 h3 {
+  color: var(--heading);
   line-height: 1.15;
   margin: 0;
   text-wrap: balance;
@@ -103,8 +100,8 @@ a:hover {
 }
 
 ::selection {
-  background: var(--accent);
-  color: var(--accent-contrast);
+  background: var(--od-selection);
+  color: var(--heading);
 }
 
 .container {
@@ -157,7 +154,7 @@ a:hover {
 }
 
 .site-header nav a:hover {
-  color: var(--text);
+  color: var(--heading);
 }
 
 /* ---------- Hero ---------- */
@@ -195,7 +192,7 @@ a:hover {
 }
 
 .eyebrow {
-  color: var(--accent);
+  color: var(--od-green);
   margin-bottom: 1rem;
 }
 
@@ -206,6 +203,10 @@ a:hover {
   line-height: 1.04;
 }
 
+.hero h1 .name {
+  color: var(--od-red);
+}
+
 .lede {
   margin-top: 1.5rem;
   max-width: 36rem;
@@ -214,7 +215,7 @@ a:hover {
 }
 
 .lede a {
-  color: var(--text);
+  color: var(--heading);
 }
 
 .actions {
@@ -231,7 +232,7 @@ a:hover {
   border: 1px solid var(--border);
   border-radius: 999px;
   background: var(--surface);
-  color: var(--text);
+  color: var(--heading);
   font-size: 0.95rem;
   font-weight: 500;
   text-decoration: none;
@@ -266,7 +267,7 @@ a:hover {
 }
 
 .section-label {
-  color: var(--muted);
+  color: var(--od-orange);
   margin-bottom: 0.5rem;
 }
 
@@ -318,7 +319,7 @@ a:hover {
 }
 
 .card h3 a {
-  color: var(--text);
+  color: var(--heading);
   text-decoration: none;
 }
 
@@ -371,9 +372,9 @@ a:hover {
   font-family: var(--font-mono);
   font-size: 0.75rem;
   line-height: 1;
-  padding: 0.35rem 0.55rem;
+  padding: 0.3rem 0.5rem;
+  border: 1px solid var(--border);
   border-radius: 6px;
-  background: var(--accent-soft);
   color: var(--tag-text);
 }
 
@@ -439,7 +440,7 @@ a:hover {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   background: var(--surface);
-  color: var(--text);
+  color: var(--heading);
   text-decoration: none;
   transition: border-color 0.15s ease;
 }
